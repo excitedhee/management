@@ -256,13 +256,15 @@ public class ManagerEmployeeController {
 		int upCount = mngEmpMapper.annaulUpdate(leave);
 		
 		
-		LeaveEmpDTO leaveTarget = mngEmpMapper.getAnnualDetail(leave.getLeave_id());
+		//LeaveEmpDTO leaveTarget = mngEmpMapper.getAnnualDetail(leave.get);
 		
+		/*
 		if(upCount > 0) {
 			mav.addObject("clear", leaveTarget.getName());			
 		}
+		*/
 		
-		mav.addObject("annual", leaveTarget);
+		//mav.addObject("annual", leaveTarget);
 		mav.setViewName("manager/annualDetail");
 		return mav;
 	}

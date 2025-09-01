@@ -112,6 +112,7 @@
 					<col>
 					<col style="width: 150px;">
 				</colgroup>
+				
 				<tr>
 					<th>부서명</th>
 					<th>제목</th>
